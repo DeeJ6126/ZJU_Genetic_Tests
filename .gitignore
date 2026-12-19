@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+scripts/chunks/
+scripts/__pycache__/

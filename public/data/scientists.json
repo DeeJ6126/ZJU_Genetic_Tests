@@ -1,0 +1,306 @@
+{
+  "title": "遗传学科学家与经典成就配伍题库",
+  "description": "整理自 ZJU 2020-2024 秋冬历年期末配伍真题（15 位高频必考）及课程 150 题核心科学家（15 位拓展）。",
+  "items": [
+    {
+      "id": "sci-01",
+      "scientist": "E. Blackburn, C. Greider, J. Szostak",
+      "chineseName": "布莱克本、格雷德、绍斯塔克",
+      "achievement": "端粒与端粒酶（Telomere and telomerase）",
+      "tier": "exam",
+      "examYears": ["20-21", "22-23", "23-24"],
+      "chapterId": 5,
+      "note": "阐明染色体末端端粒保护机制并发现端粒酶，近 3 年期末配伍全勤必考（2009 诺贝尔生理学或医学奖）。"
+    },
+    {
+      "id": "sci-02",
+      "scientist": "R. Holliday",
+      "chineseName": "霍利迪",
+      "achievement": "同源重组模型与机制（Holliday recombination model）",
+      "tier": "exam",
+      "examYears": ["20-21", "22-23", "23-24"],
+      "chapterId": 9,
+      "note": "提出同源重组中的 Holliday 连接体分子模型，近 3 年期末配伍全勤必考。"
+    },
+    {
+      "id": "sci-03",
+      "scientist": "谈家桢（Tan Jiazhen）",
+      "chineseName": "谈家桢",
+      "achievement": "异色瓢虫色斑的镶嵌显性（镶嵌遗传）",
+      "tier": "exam",
+      "examYears": ["22-23", "23-24"],
+      "chapterId": 2,
+      "note": "发现亚洲异色瓢虫鞘翅色斑的镶嵌显性遗传规律，中国现代遗传学奠基人之一。"
+    },
+    {
+      "id": "sci-04",
+      "scientist": "D. C. Wallace",
+      "chineseName": "道格拉斯·华莱士",
+      "achievement": "Leber 遗传性视神经萎缩病（LHON）与线粒体遗传病",
+      "tier": "exam",
+      "examYears": ["22-23", "23-24"],
+      "chapterId": 6,
+      "note": "首次鉴定出由线粒体 DNA 突变引起的人类母系遗传病（LHON），开创人类线粒体医学。"
+    },
+    {
+      "id": "sci-05",
+      "scientist": "E. Charpentier, J. Doudna",
+      "chineseName": "夏庞蒂埃、杜德纳",
+      "achievement": "CRISPR/Cas9 基因编辑技术（CRISPR/Cas9 Gene-Editing）",
+      "tier": "exam",
+      "examYears": ["20-21", "23-24"],
+      "chapterId": 12,
+      "note": "开发可编程的 CRISPR/Cas9 基因组编辑工具（2020 诺贝尔化学奖）。"
+    },
+    {
+      "id": "sci-06",
+      "scientist": "T. H. Morgan",
+      "chineseName": "摩尔根",
+      "achievement": "连锁与互换定律（Law of linkage and crossing-over）",
+      "tier": "exam",
+      "examYears": ["20-21", "23-24"],
+      "chapterId": 3,
+      "note": "以果蝇白眼突变证明基因位于染色体上，创立连锁与互换定律及基因学说。"
+    },
+    {
+      "id": "sci-07",
+      "scientist": "A. Kornberg",
+      "chineseName": "科恩伯格",
+      "achievement": "发现并纯化 DNA 聚合酶（DNA polymerase）",
+      "tier": "exam",
+      "examYears": ["20-21", "22-23"],
+      "chapterId": 5,
+      "note": "在大肠杆菌中首次发现 DNA 聚合酶 I 并实现体外 DNA 合成。"
+    },
+    {
+      "id": "sci-08",
+      "scientist": "E. Lewis, C. Nüsslein-Volhard, E. Wieschaus",
+      "chineseName": "刘易斯、纽斯莱因-沃尔哈德、维绍斯",
+      "achievement": "同源异形基因（homeobox gene）与果蝇胚胎发育调控",
+      "tier": "exam",
+      "examYears": ["20-21", "22-23"],
+      "chapterId": 13,
+      "note": "通过海德堡筛选与同源异形突变揭示胚胎早期发育的基因调控层级（1995 诺贝尔奖）。"
+    },
+    {
+      "id": "sci-09",
+      "scientist": "W. Johannsen",
+      "chineseName": "约翰逊",
+      "achievement": "提出“基因（gene）”、基因型与表型概念",
+      "tier": "exam",
+      "examYears": ["22-23", "23-24"],
+      "chapterId": 1,
+      "note": "1909 年提出 gene 一词替代孟德尔的“遗传因子”，并区分 genotype 与 phenotype。"
+    },
+    {
+      "id": "sci-10",
+      "scientist": "M. Meselson, F. Stahl",
+      "chineseName": "梅塞尔森、斯塔尔",
+      "achievement": "证明 DNA 半保留复制（Semiconservative replication）",
+      "tier": "exam",
+      "examYears": ["22-23"],
+      "chapterId": 5,
+      "note": "用 15N 同位素标记与氯化铯密度梯度离心实验证实 DNA 半保留复制。"
+    },
+    {
+      "id": "sci-11",
+      "scientist": "V. A. McKusick",
+      "chineseName": "麦库西克",
+      "achievement": "创建人类孟德尔遗传性状和疾病数据库（OMIM）",
+      "tier": "exam",
+      "examYears": ["22-23"],
+      "chapterId": 2,
+      "note": "编撰《人类孟德尔遗传》（MIM/OMIM），现代医学遗传学之父。"
+    },
+    {
+      "id": "sci-12",
+      "scientist": "蒋有兴（J. H. Tjio）, A. Levan",
+      "chineseName": "蒋有兴、勒万",
+      "achievement": "精确测定人类体细胞染色体数目（2n = 46）",
+      "tier": "exam",
+      "examYears": ["22-23"],
+      "chapterId": 5,
+      "note": "1956 年纠正人类 48 条染色体的旧误，确立人类体细胞精确染色体数为 46 条。"
+    },
+    {
+      "id": "sci-13",
+      "scientist": "Susumu Tonegawa（利根川进）",
+      "chineseName": "利根川进",
+      "achievement": "抗体多样性产生的基因重排（Gene rearrangement for antibody production）",
+      "tier": "exam",
+      "examYears": ["22-23"],
+      "chapterId": 9,
+      "note": "发现免疫球蛋白基因 V(D)J 体细胞重排机制，解释抗体高度多样性的遗传基础（1987 诺贝尔奖）。"
+    },
+    {
+      "id": "sci-14",
+      "scientist": "李振声",
+      "chineseName": "李振声",
+      "achievement": "育成八倍体小偃麦（远缘杂交育种）",
+      "tier": "exam",
+      "examYears": ["23-24"],
+      "chapterId": 7,
+      "note": "将普通小麦与长穗偃麦草远缘杂交，创制小偃系列小麦品种与蓝粒小麦体系。"
+    },
+    {
+      "id": "sci-15",
+      "scientist": "W. Sutton, T. H. Boveri",
+      "chineseName": "萨顿、博韦里",
+      "achievement": "染色体遗传学说（The chromosome theory of inheritance）",
+      "tier": "exam",
+      "examYears": ["23-24"],
+      "chapterId": 1,
+      "note": "1903 年指出孟德尔遗传因子的行为与减数分裂中染色体行为平行一致，提出基因位于染色体上。"
+    },
+    {
+      "id": "sci-16",
+      "scientist": "G. Mendel",
+      "chineseName": "孟德尔",
+      "achievement": "豌豆杂交实验与分离定律、自由组合定律",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 1,
+      "note": "现代遗传学之父；后做山柳菊实验因无融合生殖未能重复 3:1 分离比。"
+    },
+    {
+      "id": "sci-17",
+      "scientist": "A. Garrod",
+      "chineseName": "加洛德",
+      "achievement": "发现尿黑酸症（先天性代谢缺陷），开创人类医学遗传研究",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 1,
+      "note": "最早将常染色体隐性遗传与人类代谢酶缺陷联系起来。"
+    },
+    {
+      "id": "sci-18",
+      "scientist": "H. de Vries, C. Correns, E. von Tschermak",
+      "chineseName": "德弗里斯、科伦斯、切尔马克",
+      "achievement": "1900 年重新发现孟德尔定律（Correns 亦发现非孟德尔质体遗传）",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 6,
+      "note": "三人于 1900 年独立重新发现孟德尔定律，标志着经典遗传学正式诞生。"
+    },
+    {
+      "id": "sci-19",
+      "scientist": "H. J. Muller",
+      "chineseName": "缪勒",
+      "achievement": "发现 X 射线诱发果蝇基因突变（物理诱变）",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 8,
+      "note": "利用 ClB 品系定量检测 X 射线诱导的 X 连锁隐性致死突变。"
+    },
+    {
+      "id": "sci-20",
+      "scientist": "F. Griffith",
+      "chineseName": "格里菲斯",
+      "achievement": "肺炎链球菌体内转化实验（发现转化现象）",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 5,
+      "note": "加热杀死的 S 型菌与活 R 型菌混合注射小鼠产生致死 S 型活菌。"
+    },
+    {
+      "id": "sci-21",
+      "scientist": "O. Avery, C. MacLeod, M. McCarty",
+      "chineseName": "艾弗里、麦克劳德、麦卡蒂",
+      "achievement": "肺炎链球菌体外转化实验证明转化因子是 DNA",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 5,
+      "note": "用 DNase 降解 DNA 后 S 型菌提取物完全丧失转化能力。"
+    },
+    {
+      "id": "sci-22",
+      "scientist": "A. Hershey, M. Chase",
+      "chineseName": "赫尔希、蔡斯",
+      "achievement": "T2 噬菌体 32P/35S 标记实验证明 DNA 是遗传物质",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 5,
+      "note": "证明只有 32P 标记的噬菌体 DNA 进入细菌并传递给子代噬菌体。"
+    },
+    {
+      "id": "sci-23",
+      "scientist": "H. Fraenkel-Conrat",
+      "chineseName": "弗伦克尔-康拉特",
+      "achievement": "烟草花叶病毒（TMV）重建实验证明 RNA 是遗传物质",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 5,
+      "note": "单独的 TMV RNA 可感染烟草并产生完整子代病毒。"
+    },
+    {
+      "id": "sci-24",
+      "scientist": "J. Watson, F. Crick",
+      "chineseName": "沃森、克里克",
+      "achievement": "提出 DNA 反向平行双螺旋结构模型",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 5,
+      "note": "1953 年结合 Rosalind Franklin 的 X 射线衍射照片提出 DNA 双螺旋模型。"
+    },
+    {
+      "id": "sci-25",
+      "scientist": "B. McClintock",
+      "chineseName": "麦克林托克",
+      "achievement": "在玉米中发现转座元件（Ac-Ds 控制系统）",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 8,
+      "note": "揭示基因组中的可移动遗传元件（转座子），打破基因位置固定不变的观念。"
+    },
+    {
+      "id": "sci-26",
+      "scientist": "S. Benzer",
+      "chineseName": "本泽",
+      "achievement": "噬菌体 T4 rII 顺反子互补与基因精细结构作图",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 4,
+      "note": "证明基因是功能的最小单位（顺反子），但不是突变和重组的最小单位。"
+    },
+    {
+      "id": "sci-27",
+      "scientist": "简悦威（Y. W. Kan）",
+      "chineseName": "简悦威",
+      "achievement": "开创限制性酶切与 Southern 印迹用于地中海贫血等产前基因诊断",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 12,
+      "note": "20 世纪 70 年代发明 RFLP 产前分子诊断技术（α/β-地中海贫血与镰状细胞贫血）。"
+    },
+    {
+      "id": "sci-28",
+      "scientist": "J.-B. Lamarck",
+      "chineseName": "拉马克",
+      "achievement": "提出用进废退与获得性状遗传学说",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 1,
+      "note": "早期进化思想先驱，近代常与跨代表观遗传现象放在一起讨论对比。"
+    },
+    {
+      "id": "sci-29",
+      "scientist": "A. H. Sturtevant",
+      "chineseName": "斯特蒂文特",
+      "achievement": "绘制世界上第一张染色体遗传连锁图谱",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 3,
+      "note": "摩尔根的学生，利用重组率估算果蝇 X 染色体上基因的线性排列与相对距离。"
+    },
+    {
+      "id": "sci-30",
+      "scientist": "G. Beadle, E. Tatum",
+      "chineseName": "比德尔、塔特姆",
+      "achievement": "粗糙链孢霉营养缺陷型实验提出“一个基因一个酶”假说",
+      "tier": "textbook",
+      "examYears": [],
+      "chapterId": 8,
+      "note": "用营养缺陷型突变体解析生化代谢途径与基因功能的一一对应关系。"
+    }
+  ]
+}
