@@ -851,14 +851,10 @@
   border-color: var(--accent-border);
 }
 
-.option-row.is-correct {
+.option-row.is-correct,
+.option-row.is-missed {
   background: var(--correct-soft);
   border-color: var(--correct-border);
-}
-
-.option-row.is-missed {
-  background: var(--missed-soft);
-  border-color: var(--missed-border);
 }
 
 .option-row.is-wrong {
@@ -901,15 +897,10 @@
   color: #ffffff;
 }
 
-.option-row.is-correct .option-badge {
+.option-row.is-correct .option-badge,
+.option-row.is-missed .option-badge {
   background: var(--correct);
   border-color: var(--correct);
-  color: #ffffff;
-}
-
-.option-row.is-missed .option-badge {
-  background: var(--missed);
-  border-color: var(--missed);
   color: #ffffff;
 }
 
@@ -935,12 +926,9 @@
   align-self: center;
 }
 
-.option-row.is-correct .option-status-label {
-  color: var(--correct);
-}
-
+.option-row.is-correct .option-status-label,
 .option-row.is-missed .option-status-label {
-  color: var(--missed);
+  color: var(--correct);
 }
 
 .option-row.is-wrong .option-status-label {

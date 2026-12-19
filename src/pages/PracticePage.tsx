@@ -530,7 +530,10 @@ export function PracticePage() {
                   answer?.isUnknown ?? false,
                 )
                 const isFocused = focusedOption === idx && !isRevealed
-                const statusLabel = JUDGMENT_LABELS[judgment]
+                const statusLabel =
+                  question.type === 'multiple' && judgment === 'missed' && !answer?.isUnknown
+                    ? '漏选'
+                    : JUDGMENT_LABELS[judgment]
 
                 return (
                   <button

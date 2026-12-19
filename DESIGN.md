@@ -4,7 +4,7 @@
 - **Core principles**:
   - Neutral monochrome grounds with hairline `1px` borders separating flat surfaces.
   - Zero ambient glow, zero gradients, zero glassmorphism, zero decorative eyebrow pills, zero emoji icons (use `lucide-react` exclusively).
-  - Single brand accent (`#5E6AD2` / `#6F7BF7` in dark) kept below 5% pixel area; restrained semantic green/red/amber strictly for answer judgment and star/warning states.
+  - Single brand accent (`#5E6AD2` / `#6F7BF7` in dark) kept below 5% pixel area; restrained semantic green/red strictly for answer judgment (all correct options stay green whether answered right, answered wrong, or missed, so "green = correct answer, red = wrong pick" stays visually unified).
   - Keyboard-first cues: monospaced `<kbd>` shortcut chips integrated cleanly into controls without clutter.
   - Modest radius ladder: `4px` (kbd/tags), `6px` (buttons/inputs), `10px` (panels/cards), never above `12px`.
   - Utilitarian motion: `120–150ms cubic-bezier(0.22, 1, 0.36, 1)`, zero bounce or spring decoration.
