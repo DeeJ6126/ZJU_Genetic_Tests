@@ -4,6 +4,7 @@ import {
   Database,
   Dna,
   Github,
+  Info,
   Keyboard,
   LayoutGrid,
   Moon,
@@ -77,6 +78,10 @@ export function AppShell({ children }: PropsWithChildren) {
             <NavLink className={navClass} to="/bank">
               <Search size={14} />
               <span>检索背题</span>
+            </NavLink>
+            <NavLink className={navClass} to="/about">
+              <Info size={14} />
+              <span>关于</span>
             </NavLink>
           </nav>
 

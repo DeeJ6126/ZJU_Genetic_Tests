@@ -1586,6 +1586,213 @@
 }
 
 /* =========================================================
+   About Page
+   ========================================================= */
+
+.about-section {
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.about-section-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+}
+
+.about-section-head h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.about-lead {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-secondary);
+  line-height: 1.65;
+}
+
+.about-subhead {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.about-item {
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.about-item strong {
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.about-item p {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+
+.ref-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ref-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-1);
+  transition: border-color 120ms var(--ease-snappy), background-color 120ms var(--ease-snappy);
+}
+
+.ref-card:hover {
+  border-color: var(--accent-border);
+  background: var(--surface-2);
+}
+
+.ref-card-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.ref-card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ref-card-title strong {
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+.ref-card-main p {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+}
+
+.ref-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.exam-ref-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.exam-ref-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  font-size: 12px;
+  transition: border-color 120ms var(--ease-snappy), background-color 120ms var(--ease-snappy);
+}
+
+.exam-ref-chip:hover {
+  border-color: var(--accent-border);
+  background: var(--surface-1);
+}
+
+.disclaimer-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+  line-height: 1.65;
+}
+
+.disclaimer-list li strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  transition: border-color 120ms var(--ease-snappy), background-color 120ms var(--ease-snappy);
+}
+
+a.contact-card:hover {
+  border-color: var(--accent-border);
+  background: var(--surface-1);
+}
+
+.contact-card-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.contact-card-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+  user-select: text;
+  word-break: break-all;
+}
+
+a.contact-card .contact-card-value {
+  color: var(--accent);
+}
+
+/* =========================================================
    Responsive Breakpoints
    ========================================================= */
 
@@ -1638,7 +1845,10 @@
 
   .matching-board,
   .review-options-grid,
-  .shortcuts-grid {
+  .shortcuts-grid,
+  .about-grid,
+  .exam-ref-grid,
+  .contact-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 

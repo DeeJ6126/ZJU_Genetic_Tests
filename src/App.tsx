@@ -2,6 +2,7 @@ import { Navigate, Route, Routes } from 'react-router-dom'
 import { AppShell } from './components/AppShell'
 import { QuizProvider } from './context/QuizContext'
 import { useDataBanks } from './hooks/useDataBanks'
+import { AboutPage } from './pages/AboutPage'
 import { BankPage } from './pages/BankPage'
 import { DashboardPage } from './pages/DashboardPage'
 import { MatchingPage } from './pages/MatchingPage'
@@ -50,6 +51,7 @@ export default function App() {
           <Route element={<MistakesPage />} path="/mistakes" />
           <Route element={<MatchingPage />} path="/matching" />
           <Route element={<BankPage />} path="/bank" />
+          <Route element={<AboutPage />} path="/about" />
           <Route element={<Navigate replace to="/" />} path="*" />
         </Routes>
       </AppShell>
