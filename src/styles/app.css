@@ -157,6 +157,12 @@
   gap: 6px;
 }
 
+.footer-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
 .footer-kbd-trigger {
   display: inline-flex;
   align-items: center;

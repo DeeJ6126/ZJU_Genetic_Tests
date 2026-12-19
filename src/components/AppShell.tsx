@@ -3,6 +3,7 @@ import {
   BookOpen,
   Database,
   Dna,
+  Github,
   Keyboard,
   LayoutGrid,
   Moon,
@@ -117,16 +118,27 @@ export function AppShell({ children }: PropsWithChildren) {
         <div className="footer-inner">
           <span className="footer-note">
             <BookOpen size={13} />
-            <span>ZJU 遗传学及实验 · 150 独立题（170 原卷去重）与 30 位科学家配伍</span>
+            <span>ZJU 遗传学及实验 · 由生科院开设</span>
           </span>
-          <button
-            className="footer-kbd-trigger"
-            onClick={() => setShortcutsOpen(true)}
-            type="button"
-          >
-            <span>全程键盘操作</span>
-            <kbd>?</kbd>
-          </button>
+          <div className="footer-actions">
+            <button
+              className="footer-kbd-trigger"
+              onClick={() => setShortcutsOpen(true)}
+              type="button"
+            >
+              <span>全程键盘操作</span>
+              <kbd>?</kbd>
+            </button>
+            <a
+              className="footer-kbd-trigger"
+              href="https://github.com/DeeJ6126/ZJU_Genetic_Tests"
+              rel="noreferrer"
+              target="_blank"
+            >
+              <Github size={13} />
+              <span>GitHub</span>
+            </a>
+          </div>
         </div>
       </footer>
 
